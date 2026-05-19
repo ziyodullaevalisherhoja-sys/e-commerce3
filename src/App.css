@@ -1,0 +1,11 @@
+/* App.css can be used for page-specific or global overrides if needed, 
+   but most styles will be in components or index.css */
+.page-transition-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}

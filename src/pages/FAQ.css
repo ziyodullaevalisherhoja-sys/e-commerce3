@@ -1,0 +1,144 @@
+.faq-page {
+  padding-top: 100px;
+}
+
+.faq-header {
+  margin-bottom: 60px;
+}
+
+.faq-search {
+  max-width: 600px;
+  margin: 32px auto;
+  background: white;
+  padding: 8px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--border);
+}
+
+.faq-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+}
+
+.faq-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.faq-tabs .btn {
+  padding: 8px 24px;
+}
+
+.faq-tabs .btn.active {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.faq-list {
+  max-width: 800px;
+  margin: 0 auto 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  background: white;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.faq-item.open {
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
+}
+
+.faq-question {
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.faq-question h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.faq-answer {
+  padding: 0 24px 24px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.read-more {
+  color: var(--primary);
+  font-weight: 700;
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+
+/* FAQ CTA */
+.faq-cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.faq-cta p {
+  color: var(--text-muted);
+  margin-bottom: 48px;
+}
+
+.cta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.cta-item {
+  padding: 32px;
+  background: var(--bg-section);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.cta-icon {
+  width: 48px;
+  height: 48px;
+  background: white;
+  color: var(--primary);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  box-shadow: var(--shadow-sm);
+}
+
+.cta-item h3 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.cta-item p {
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .cta-grid {
+    grid-template-columns: 1fr;
+  }
+}
